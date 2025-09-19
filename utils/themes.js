@@ -1,0 +1,38 @@
+export const THEMES = {
+  EvergreenPeak: {
+    name: 'Evergreen Peak',
+    primaryColor: '#2ecc71',
+    secondaryColor: '#90d490',
+    bannerImage: require('../assets/General/mountain-green.jpg'),
+    challengeBg: require('../assets/General/daily-green.jpg'),
+    badgeBg: require('../assets/General/badge-green.jpg'),
+    resultBg: require('../assets/General/result-green.png'),
+  },
+  FrostwindRidge: {
+    name: 'Frostwind Ridge',
+    primaryColor: '#1565C0',
+    secondaryColor: '#BBDEFB',
+    bannerImage: require('../assets/General/mountain-blue.jpg'),
+    challengeBg: require('../assets/General/daily-blue.jpg'),
+    badgeBg: require('../assets/General/badge-blue.jpg'),
+    resultBg: require('../assets/General/result-blue.png'),
+  },
+  SunfireSummit: {
+    name: 'Sunfire Summit',
+    primaryColor: '#f39c12',
+    secondaryColor: '#fcdfac',
+    bannerImage: require('../assets/General/mountain-orange.jpg'),
+    challengeBg: require('../assets/General/daily-orange.jpg'),
+    badgeBg: require('../assets/General/badge-orange.jpg'),
+    resultBg: require('../assets/General/result-orange.png'),
+  },
+  TwilightCrest: {
+    name: 'Twilight Crest',
+    primaryColor: '#9029FF',
+    secondaryColor: '#e4cffc',
+    bannerImage: require('../assets/General/mountain-purple.jpg'),
+    challengeBg: require('../assets/General/daily-purple.jpg'),
+    badgeBg: require('../assets/General/badge-purple.jpg'),
+    resultBg: require('../assets/General/result-purple.png'),
+  },
+};
